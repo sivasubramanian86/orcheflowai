@@ -118,7 +118,7 @@ async def get_recommendations(user_id: str = "siva_dev"):
     search_tool = Tool.from_google_search_retrieval(
         google_search_retrieval=gm.grounding.GoogleSearchRetrieval()
     )
-    model = GenerativeModel("gemini-1.5-flash", tools=[search_tool])
+    model = GenerativeModel("gemini-3.8-flash-001", tools=[search_tool])
     
     prompt = f"""
     You are the OrcheFlowAI spatial agent. 

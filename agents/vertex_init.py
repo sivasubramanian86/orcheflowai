@@ -14,18 +14,18 @@ GCP_PROJECT = os.getenv("GOOGLE_CLOUD_PROJECT", "genai-apac-2026-491004")
 GCP_LOCATION = os.getenv("GOOGLE_CLOUD_LOCATION", "us-central1")
 
 # ADK-compatible model string format (No prefix needed for ADK 1.x google provider)
-ORCHESTRATOR_MODEL = os.getenv("GEMINI_ORCHESTRATOR_MODEL", "gemini-1.5-flash-002")
-SUBAGENT_MODEL     = os.getenv("GEMINI_SUBAGENT_MODEL",     "gemini-1.5-flash-002")
+ORCHESTRATOR_MODEL = os.getenv("GEMINI_ORCHESTRATOR_MODEL", "gemini-3.8-flash-001")
+SUBAGENT_MODEL     = os.getenv("GEMINI_SUBAGENT_MODEL",     "gemini-3.8-flash-001")
 
 # Vertex AI raw model IDs for direct SDK calls
-ORCHESTRATOR_MODEL_RAW = "gemini-1.5-flash-002"
-SUBAGENT_MODEL_RAW     = "gemini-1.5-flash-002"
+ORCHESTRATOR_MODEL_RAW = "gemini-3.8-flash-001"
+SUBAGENT_MODEL_RAW     = "gemini-3.8-flash-001"
 
-# Fallback hierarchy (skill 11: primary → fallback → cross-region)
+# Fallback hierarchy (primary -> fallback -> cross-region)
 MODEL_FALLBACK_CHAIN = [
-    "gemini-2.0-flash",
-    "gemini-1.5-flash-002",
-    "gemini-1.5-pro-002",
+    "gemini-3.8-flash-001",
+    "gemini-3.8-pro-001",
+    "gemini-2.5-flash",
 ]
 
 
